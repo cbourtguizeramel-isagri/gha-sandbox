@@ -1,9 +1,10 @@
 name: Race
 on: workflow_dispatch
-concurency:
-    groupe: race
+concurrency:
+    group: race
     cancel-in-progress: false
 jobs:
     slow:
         runs-on: ubuntu-latests
-        steps: sleep 60
+        steps: 
+            - run: sleep 60
