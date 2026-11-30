@@ -2,7 +2,7 @@ name: Race
 on: workflow_dispatch
 concurrency:
     group: race
-    cancel-in-progress: false
+    cancel-in-progress: true
 jobs:
     slow:
         runs-on: ubuntu-latest
